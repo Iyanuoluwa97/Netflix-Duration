@@ -23,7 +23,12 @@ The analysis follows a structured data science workflow:
 | [`Netflix Duration.ipynb`](file:///c:/Users/HP/OneDrive/Desktop/Projectssssss/Netflix%20Duration/Netflix%20Duration.ipynb) | Jupyter Notebook | Core Python script executing the dataset load, filtering, subset coloring, and Matplotlib plotting routines. |
 
 ---
+## Key Results & Achievements
 
+* **Hypothesis Validation**: Confirmed the hypothesis that movies on Netflix are getting shorter, showing a clear visual decline in average running times from 2011 to 2020.
+* **Genre Attribution**: Proved via a colored scatter plot that the decline is not uniform across all cinema but is highly concentrated in specific genres: **Documentaries** (blue), **Children's movies** (red), and **Stand-Up specials** (green), which frequently run under 60 minutes.
+
+  
 ## Key Findings
 
 The notebook answers the prompt: *Are we certain that movies are getting shorter?*
